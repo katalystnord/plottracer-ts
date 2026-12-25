@@ -1,4 +1,8 @@
-# PlotTracer
+# PlotTracer 2 (TypeScript)
+
+> **This is PlotTracer 2.x, up to 2.9.8, in TypeScript and Electron.** PlotTracer goes on in Rust as version 3, in
+> [katalystnord/plottracer](https://github.com/katalystnord/plottracer). Installers of every version are on
+> [its releases page](https://github.com/katalystnord/plottracer/releases).
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 

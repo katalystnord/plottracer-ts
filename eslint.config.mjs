@@ -16,6 +16,7 @@ export default tseslint.config(
   {
     ignores: [
       'ui/dist/**',
+      'rust/wasm/pkg/**',
       'node_modules/**',
       'dist-core/**',
       'dist/**',
