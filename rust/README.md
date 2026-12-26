@@ -12,4 +12,4 @@ expects that repository beside this one, or at `PLOTTRACER`.
 
 - **Recorded answers:** `golden/gen` calls the TypeScript and writes `rust/golden/data/<module>.json`, which PlotTracer 3
   replays. To take over a file made again: put the figures' new folder in its paths (`engine/__tests__/fixtures` is
-  `rust/fixtures/engine` there), and run `golden/american.py` for the texts that are in American spelling in PlotTracer 3.
+  `fixtures/engine` there), and run `golden/american.py` for the texts that are in American spelling in PlotTracer 3.

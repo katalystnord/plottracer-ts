@@ -7,7 +7,7 @@ set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 bindgen=${WASM_BINDGEN:-$HOME/.local/share/plottracer-rust/cargo/bin/wasm-bindgen}
 target=${CARGO_TARGET_DIR:-$HOME/.cache/plottracer-rust-target/wasm}
-cd "${PLOTTRACER:-$here/../../../plottracer}/rust"
+cd "${PLOTTRACER:-$here/../../../plottracer}"
 CARGO_TARGET_DIR=$target cargo build -q --release --target wasm32-unknown-unknown -p plottracer-wasm
 rm -rf "$here/pkg"
 "$bindgen" --target web --out-dir "$here/pkg" "$target/wasm32-unknown-unknown/release/plottracer_wasm.wasm"
